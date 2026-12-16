@@ -1,0 +1,207 @@
+{
+  "tested_utc": "2026-12-13T12:43:27.055919+00:00",
+  "environment": "Python ASGI transport and disposable local SQLite, capture-only queue",
+  "mixed_cancellation_retry": "At most three requests on the documented busy conflict, each timed separately.",
+  "clients": 20,
+  "iterations_each": 3,
+  "day": "2026-12-15",
+  "journeys": {
+    "samples": [
+      {
+        "event_alias": "event-1",
+        "assigned_booking_alias": "assigned-1",
+        "room": "demo-group-small",
+        "slot": "08:00",
+        "dispatch_hold_ms": 0,
+        "cancellation_response_ms": 1.843,
+        "release_timestamp_to_queued_ms": 1.459,
+        "worker_call_ms": 0.903,
+        "release_timestamp_to_assignment_commit_readback_ms": 3.934,
+        "state": [
+          "holder_cancelled+outbox_pending",
+          "queued",
+          "one_owner_booking+entry_assigned",
+          "identical_duplicate_receipt",
+          "assigned_owner_cancelled"
+        ]
+      },
+      {
+        "event_alias": "event-2",
+        "assigned_booking_alias": "assigned-2",
+        "room": "demo-group-small",
+        "slot": "09:00",
+        "dispatch_hold_ms": 150.0,
+        "cancellation_response_ms": 1.668,
+        "release_timestamp_to_queued_ms": 161.922,
+        "worker_call_ms": 1.738,
+        "release_timestamp_to_assignment_commit_readback_ms": 165.032,
+        "state": [
+          "holder_cancelled+outbox_pending",
+          "queued",
+          "one_owner_booking+entry_assigned",
+          "identical_duplicate_receipt",
+          "assigned_owner_cancelled"
+        ]
+      },
+      {
+        "event_alias": "event-3",
+        "assigned_booking_alias": "assigned-3",
+        "room": "demo-group-small",
+        "slot": "10:00",
+        "dispatch_hold_ms": 0,
+        "cancellation_response_ms": 2.272,
+        "release_timestamp_to_queued_ms": 2.164,
+        "worker_call_ms": 1.149,
+        "release_timestamp_to_assignment_commit_readback_ms": 8.695,
+        "state": [
+          "holder_cancelled+outbox_pending",
+          "queued",
+          "one_owner_booking+entry_assigned",
+          "identical_duplicate_receipt",
+          "assigned_owner_cancelled"
+        ]
+      },
+      {
+        "event_alias": "event-4",
+        "assigned_booking_alias": "assigned-4",
+        "room": "demo-group-small",
+        "slot": "11:00",
+        "dispatch_hold_ms": 150.0,
+        "cancellation_response_ms": 1.99,
+        "release_timestamp_to_queued_ms": 158.048,
+        "worker_call_ms": 1.783,
+        "release_timestamp_to_assignment_commit_readback_ms": 171.408,
+        "state": [
+          "holder_cancelled+outbox_pending",
+          "queued",
+          "one_owner_booking+entry_assigned",
+          "identical_duplicate_receipt",
+          "assigned_owner_cancelled"
+        ]
+      },
+      {
+        "event_alias": "event-5",
+        "assigned_booking_alias": "assigned-5",
+        "room": "demo-group-small",
+        "slot": "12:00",
+        "dispatch_hold_ms": 0,
+        "cancellation_response_ms": 2.481,
+        "release_timestamp_to_queued_ms": 6.129,
+        "worker_call_ms": 1.187,
+        "release_timestamp_to_assignment_commit_readback_ms": 10.491,
+        "state": [
+          "holder_cancelled+outbox_pending",
+          "queued",
+          "one_owner_booking+entry_assigned",
+          "identical_duplicate_receipt",
+          "assigned_owner_cancelled"
+        ]
+      },
+      {
+        "event_alias": "event-6",
+        "assigned_booking_alias": "assigned-6",
+        "room": "demo-group-small",
+        "slot": "13:00",
+        "dispatch_hold_ms": 150.0,
+        "cancellation_response_ms": 2.02,
+        "release_timestamp_to_queued_ms": 168.274,
+        "worker_call_ms": 1.716,
+        "release_timestamp_to_assignment_commit_readback_ms": 172.312,
+        "state": [
+          "holder_cancelled+outbox_pending",
+          "queued",
+          "one_owner_booking+entry_assigned",
+          "identical_duplicate_receipt",
+          "assigned_owner_cancelled"
+        ]
+      }
+    ],
+    "cancellation_response": {
+      "count": 6,
+      "p50_ms": 1.99,
+      "p95_ms": 2.481,
+      "max_ms": 2.481
+    },
+    "condition_conflicts": 0
+  },
+  "fixed_slot": {
+    "statuses": {
+      "200": 98,
+      "201": 38,
+      "409": 22
+    },
+    "expected_booking_conflicts": 22,
+    "retryable_cancellation_conflicts": 0,
+    "unexpected_http_errors": 0,
+    "condition_conflicts": 48,
+    "persisted_invariants": "PASS",
+    "overall": {
+      "count": 158,
+      "p50_ms": 5.659,
+      "p95_ms": 118.448,
+      "max_ms": 228.211
+    },
+    "by_operation": {
+      "search": {
+        "count": 60,
+        "p50_ms": 3.187,
+        "p95_ms": 16.062,
+        "max_ms": 16.998
+      },
+      "create": {
+        "count": 60,
+        "p50_ms": 13.318,
+        "p95_ms": 157.299,
+        "max_ms": 228.211
+      },
+      "cancel": {
+        "count": 38,
+        "p50_ms": 4.249,
+        "p95_ms": 45.448,
+        "max_ms": 65.559
+      }
+    },
+    "p95_target_ms": 1000,
+    "p95_target_passed": true
+  },
+  "spread_slots": {
+    "statuses": {
+      "200": 119,
+      "201": 59,
+      "409": 1
+    },
+    "expected_booking_conflicts": 1,
+    "retryable_cancellation_conflicts": 0,
+    "unexpected_http_errors": 0,
+    "condition_conflicts": 8,
+    "persisted_invariants": "PASS",
+    "overall": {
+      "count": 179,
+      "p50_ms": 8.088,
+      "p95_ms": 120.539,
+      "max_ms": 296.517
+    },
+    "by_operation": {
+      "search": {
+        "count": 60,
+        "p50_ms": 2.566,
+        "p95_ms": 15.478,
+        "max_ms": 17.423
+      },
+      "create": {
+        "count": 60,
+        "p50_ms": 14.878,
+        "p95_ms": 175.414,
+        "max_ms": 296.517
+      },
+      "cancel": {
+        "count": 59,
+        "p50_ms": 8.789,
+        "p95_ms": 103.134,
+        "max_ms": 136.469
+      }
+    },
+    "p95_target_ms": 1000,
+    "p95_target_passed": true
+  }
+}

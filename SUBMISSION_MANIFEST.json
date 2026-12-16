@@ -19,36 +19,27 @@
       "transformations": []
     },
     {
-      "export_bytes": 820,
-      "export_sha256": "b844873eb093a0c8a1b1e4cb535059072b99b2ce06dd69cfa25f9d2344f6a97c",
+      "export_bytes": 800,
+      "export_sha256": "1092d6336ceffd7c7497a1ff6bf7984d913438f639ab2e36b593f8ca2e64d14e",
       "path": "AGENTS.md",
-      "source_bytes": 820,
+      "source_bytes": 800,
       "source_path": "AGENTS.md",
-      "source_sha256": "b844873eb093a0c8a1b1e4cb535059072b99b2ce06dd69cfa25f9d2344f6a97c",
+      "source_sha256": "1092d6336ceffd7c7497a1ff6bf7984d913438f639ab2e36b593f8ca2e64d14e",
       "transformations": [
-        "generated_standalone_guidance"
+        "generated_standalone_guidance",
+        "removed_redundant_ai_use_2026_12_16"
       ]
     },
     {
-      "export_bytes": 42934,
-      "export_sha256": "189f68929debc7364fa91ad671ed4f9440ca0f80908026b6e2f62047b6c6ed17",
-      "path": "AI_USE.md",
-      "source_bytes": 42934,
-      "source_path": "AI_USE.md",
-      "source_sha256": "189f68929debc7364fa91ad671ed4f9440ca0f80908026b6e2f62047b6c6ed17",
-      "transformations": [
-        "consolidated_2026_12_16_submission_review"
-      ]
-    },
-    {
-      "export_bytes": 25591,
-      "export_sha256": "dd6a65125d733b2f753ead6699d69a56c4bf2722f5055843eb2700e059c22fbe",
+      "export_bytes": 25496,
+      "export_sha256": "2553343dfabeb20a47e45f1a860f67210b99f8ad308f2cf8996b955f930a6a79",
       "path": "README.md",
-      "source_bytes": 25591,
+      "source_bytes": 25496,
       "source_path": "README.md",
-      "source_sha256": "dd6a65125d733b2f753ead6699d69a56c4bf2722f5055843eb2700e059c22fbe",
+      "source_sha256": "2553343dfabeb20a47e45f1a860f67210b99f8ad308f2cf8996b955f930a6a79",
       "transformations": [
-        "consolidated_2026_12_16_submission_review"
+        "consolidated_2026_12_16_submission_review",
+        "removed_redundant_ai_use_2026_12_16"
       ]
     },
     {
@@ -97,25 +88,27 @@
       "transformations": []
     },
     {
-      "export_bytes": 13022,
-      "export_sha256": "9e2447d25fe1e7359227a4873b599743cfaa79bfa30aae5c34f9231713d99f63",
+      "export_bytes": 13014,
+      "export_sha256": "d069be9b2f5ffd8a30e6523d600036cd673957b295309b795dc1db244542c08f",
       "path": "docs/COURSE_ACCEPTANCE.md",
-      "source_bytes": 13022,
+      "source_bytes": 13014,
       "source_path": "docs/COURSE_ACCEPTANCE.md",
-      "source_sha256": "9e2447d25fe1e7359227a4873b599743cfaa79bfa30aae5c34f9231713d99f63",
+      "source_sha256": "d069be9b2f5ffd8a30e6523d600036cd673957b295309b795dc1db244542c08f",
       "transformations": [
-        "consolidated_2026_12_16_submission_review"
+        "consolidated_2026_12_16_submission_review",
+        "removed_redundant_ai_use_2026_12_16"
       ]
     },
     {
-      "export_bytes": 5845,
-      "export_sha256": "25269e4ca0cf24d154e03857cf748b79c0812a66181f93ea6450e757838ce6ec",
+      "export_bytes": 5795,
+      "export_sha256": "1a3db117c606ecc00396a846faf711da5a1210e3cbdeef97992b2251db75e5c0",
       "path": "docs/COURSE_REQUIREMENTS.md",
-      "source_bytes": 5845,
+      "source_bytes": 5795,
       "source_path": "docs/COURSE_REQUIREMENTS.md",
-      "source_sha256": "25269e4ca0cf24d154e03857cf748b79c0812a66181f93ea6450e757838ce6ec",
+      "source_sha256": "1a3db117c606ecc00396a846faf711da5a1210e3cbdeef97992b2251db75e5c0",
       "transformations": [
-        "consolidated_2026_12_16_submission_review"
+        "consolidated_2026_12_16_submission_review",
+        "removed_redundant_ai_use_2026_12_16"
       ]
     },
     {

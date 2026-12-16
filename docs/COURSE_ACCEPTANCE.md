@@ -34,7 +34,7 @@ The report is integrated in [README.md](../README.md). The lead and an independe
 - [x] **8 Scale.** Section 8 and the linked numerical analysis preserve the [cloud p95 target failure](evidence/azure/CLOUD_LOAD.json), passing safety/cleanup checks and [managed post-load joins](evidence/AZURE_EVENT_PATH_CORRELATION.json), with the 20-logical-client/shared-account basis, expected conflicts and exclusions. Proposed bottlenecks and responses are qualified; cold-start/soak/auth throughput and cross-replica placement are unmeasured.
 - [x] **9 Limitations.** Section 9 retains fictional identities/rooms, no school connector, simulated/no-email receipts, failed cloud p95, LRS/single region, history growth, unavailable actual bill, untested restore, human gaps and next-month priorities.
 - [ ] **10 Team.** The [team section](../README.md#10-team) names all six members, records documented contributions, and lists proposed final handoff roles. A complete record of past individual contributions remains open.
-- [x] **11 AI acknowledgement.** Section 11 and [AI_USE.md](../AI_USE.md) cover the system/link, purposes, prompts, artifacts and actual checks in the [course format](COURSE_REQUIREMENTS.md#ai-policy-and-acknowledgement). Human review is not invented, and the Session 14 prohibition is explicit.
+- [x] **11 AI acknowledgement.** [Section 11](../README.md#11-ai-acknowledgement) covers the AI systems, purposes, prompts, and outputs in the [course format](COURSE_REQUIREMENTS.md#ai-policy-and-acknowledgement). Human review is not invented, and the Session 14 prohibition is explicit.
 
 ## Presentation, submission, and human gates
 
